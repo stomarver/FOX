@@ -17,4 +17,7 @@ So this is a patch to the game files instead.
 
 In my screenshots bloom is turned off, so the fog difference is easier to
 see:
-
+https://github.com/stomarver/FOX/blob/main/preview/ingame_before.png?raw=true
+https://github.com/stomarver/FOX/blob/main/preview/ingame_after.png?raw=true
+https://github.com/stomarver/FOX/blob/main/preview/mainmenu_before.png?raw=true
+https://github.com/stomarver/FOX/blob/main/preview/mainmenu_after.png?raw=true
