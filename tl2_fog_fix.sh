@@ -1,17 +1,4 @@
 #!/bin/bash
-# tl2_fog_fox - fog fix for the native Linux version of Torchlight II.
-#
-# The skinning shaders write a negative fog distance: fogPos.z is negative
-# in front of the camera, and Mesa ignores that. This script rewrites that
-# line in the files under programs/ and keeps the originals in FOX/ inside
-# the game folder. Patch rules follow the torchlight2-arm64-linux project.
-#
-# usage:
-#   ./tl2_fog_fox.sh                      find the game, patch it
-#   ./tl2_fog_fox.sh /path/to/game        patch this folder
-#   ./tl2_fog_fox.sh restore              copy backups from FOX/ back
-#   ./tl2_fog_fox.sh restore /path/to/game
-
 set -u
 
 find_game() {
