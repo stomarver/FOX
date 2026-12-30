@@ -25,3 +25,6 @@ see:
 <img src="preview/mainmenu_before.png" alt="mainmenu before" width="49%">
 <img src="preview/mainmenu_after.png" alt="mainmenu after" width="49%">
 </p>
+
+---
+_OBVIOUSLY, I’m not challenging the ownership of Torchlight 2; the rights OBVIOUSLY belong to Runic Games and the higher‑ups; this is just a patch that compiles right on your machine. The code is distributed “as is”; make forks, take it for yourself, do whatever you want, basically._
